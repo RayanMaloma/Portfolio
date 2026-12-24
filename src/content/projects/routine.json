@@ -1,0 +1,149 @@
+{
+  "order": 4,
+  "layout": "posts",
+  "title": {
+    "ar": "روتين",
+    "en": "Routine"
+  },
+  "cardLine": {
+    "ar": "تصميم بوستات لمواقع التواصل الاجتماعي",
+    "en": "Social media post design"
+  },
+  "cardImage": "../../assets/work/routine-card.webp",
+  "heading": {
+    "ar": "بوستات تواصل اجتماعي لتطبيق يجمع مقاهي من الرياض في اشتراك واحد.",
+    "en": "Social media posts for an app that brings cafés in Riyadh into one subscription."
+  },
+  "stage": "#d3e6da",
+  "tint": [
+    "#1e031b",
+    "#5e0b54",
+    "#14b8af"
+  ],
+  "facts": [
+    {
+      "label": {
+        "ar": "دوري",
+        "en": "My part"
+      },
+      "value": {
+        "ar": "تصميم البوستات",
+        "en": "Post design"
+      }
+    },
+    {
+      "label": {
+        "ar": "المجال",
+        "en": "Field"
+      },
+      "value": {
+        "ar": "تطبيق قهوة",
+        "en": "Coffee app"
+      }
+    },
+    {
+      "label": {
+        "ar": "المنصات",
+        "en": "Platforms"
+      },
+      "value": {
+        "ar": "إنستقرام وتويتر",
+        "en": "Instagram and Twitter"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "image": "../../assets/work/routine-1.webp",
+      "title": {
+        "ar": "ليش روتين؟",
+        "en": "Why Routine?"
+      },
+      "text": {
+        "ar": "أول بوست في السلسلة. يتكلم عن محبين القهوة اللي يشربونها كل يوم.",
+        "en": "The first post in the series. It talks about people who drink coffee every day."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-2.webp",
+      "title": {
+        "ar": "المشكلة",
+        "en": "The problem"
+      },
+      "text": {
+        "ar": "كلمة \"لكن!\" كبيرة في النص، وتحتها المشكلة اللي جاء منها التطبيق.",
+        "en": "A large “But!” in the middle, with the problem behind the app below it."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-3.webp",
+      "title": {
+        "ar": "الحل",
+        "en": "The solution"
+      },
+      "text": {
+        "ar": "خدمتين مشروحة باختصار، ومعها شاشات من التطبيق.",
+        "en": "Two services explained briefly, with screens from the app."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-4.webp",
+      "title": {
+        "ar": "طريقة الاستخدام",
+        "en": "How it works"
+      },
+      "text": {
+        "ar": "ثلاث خطوات: تختار المقهى، وتعطيهم الباركود، وتاخذ قهوتك.",
+        "en": "Three steps: choose a café, show the code, take your coffee."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-5.webp",
+      "title": {
+        "ar": "شبكة المقاهي",
+        "en": "Café network"
+      },
+      "text": {
+        "ar": "خريطة الرياض عليها مواقع المقاهي، وتحتها شعاراتهم.",
+        "en": "A map of Riyadh with the cafés marked, and their logos below."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-6.webp",
+      "title": {
+        "ar": "رحلة القهوة",
+        "en": "Coffee journey"
+      },
+      "text": {
+        "ar": "عشر خطوات مرسومة، من زراعة البن إلى الكوب.",
+        "en": "Ten illustrated steps, from growing the coffee to the cup."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-7.webp",
+      "title": {
+        "ar": "الدول المنتجة",
+        "en": "Coffee producers"
+      },
+      "text": {
+        "ar": "أكبر خمس دول تنتج القهوة، بالأرقام وعلى الخريطة.",
+        "en": "The five largest coffee producers, in numbers and on the map."
+      }
+    },
+    {
+      "image": "../../assets/work/routine-8.webp",
+      "title": {
+        "ar": "نصائح للقهوة",
+        "en": "Coffee tips"
+      },
+      "text": {
+        "ar": "خمس نصائح قصيرة، كل نصيحة لها رسمة.",
+        "en": "Five short tips, each with its own drawing."
+      }
+    }
+  ],
+  "message": {
+    "ar": "صممت بوستات روتين لمواقع التواصل الاجتماعي.",
+    "en": "I designed the social media posts for Routine."
+  }
+}

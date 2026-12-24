@@ -1,21 +1,76 @@
 ---
+import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import Hero from '../components/Hero.astro';
-import SelectedWork from '../components/work/SelectedWork.astro';
-import Positioning from '../components/Positioning.astro';
-import PlaygroundTeaser from '../components/PlaygroundTeaser.astro';
-import AboutTeaser from '../components/AboutTeaser.astro';
+import '../styles/home.css';
+import T from '../components/T.astro';
+import Arrow from '../components/Arrow.astro';
+import ui from '../content/ui.json';
+import { SITE } from '../config/site';
+import homeJs from '../scripts/home.js?raw';
+import avatar from '../assets/avatar.webp';
+import translate from '../assets/translate.svg?raw';
+import routine from '../assets/logos/routine.webp';
+import club from '../assets/logos/club.webp';
+import tamakan from '../assets/logos/tamakan.webp';
+import rknh from '../assets/logos/rknh.webp';
+import mosbah from '../assets/logos/mosbah.webp';
+import dshopper from '../assets/logos/dshopper.webp';
+
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const logos = [
+  [routine, 'Routine'], [club, 'Cultural and Social Club'], [tamakan, 'Tamakkan'],
+  [rknh, 'RKNH'], [mosbah, 'Omar Mosbah'], [dshopper, 'D Shopper'],
+] as const;
+const link = (s: string) => s.replace('{whatsapp}', SITE.links.whatsapp);
+const person = {
+  '@context': 'https://schema.org', '@type': 'Person',
+  name: SITE.name, alternateName: ui.site.fullName.ar, jobTitle: ui.site.role.en,
+  url: Astro.site, alumniOf: 'King Saud University', sameAs: [SITE.links.linkedin],
+};
 ---
 
-<Base>
-  <Hero />
-  <SelectedWork />
-  <Positioning />
-  <AboutTeaser />
-  <PlaygroundTeaser />
-</Base>
+<Base title={ui.site.title} description={`${ui.hero.plain.ar}.`}>
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
 
-<script>
-  import { initLenis } from '../scripts/lenis';
-  initLenis();
-</script>
+  <header class="bar"><a class="id" href="#top"><img src={avatar.src} width="40" height="40" alt="" /><span><b><T t={ui.site.name} /></b><small><T t={ui.site.role} /></small></span></a>
+    <nav class="links"><a href="#work"><T t={ui.nav.work} /></a><a href="#skills"><T t={ui.nav.services} /></a><a href="#faq"><T t={ui.nav.questions} /></a><button id="lang" type="button"><Fragment set:html={translate} /><span data-ar lang="en">English</span><span data-en lang="ar">العربية</span></button><a class="glow" href="#contact"><i></i><T t={ui.nav.contactMe} /></a></nav></header>
+
+  <main id="main">
+    <section class="hero">
+      <h1><span class="sr"><T t={ui.hero.plain} /></span><span aria-hidden="true"><span data-ar><span class="ln" data-t={ui.hero.lines[0].fit}>{ui.hero.lines[0].text}</span><em><span class="ln" data-t={ui.hero.lines[1].fit}>{ui.hero.lines[1].text}</span><span class="ln" data-t={ui.hero.lines[2].fit}>{ui.hero.lines[2].text}</span></em></span><span data-en>{ui.hero.en[0]}<em>{ui.hero.en[1]}</em></span></span></h1>
+      <a class="glow" href="#contact"><i></i><T t={ui.hero.cta} /></a>
+    </section>
+
+    <div class="logos">{[0, 1, 2].map((n) => <div aria-hidden={n ? 'true' : undefined}>{logos.map(([img, name]) => <img src={img.src} width={img.width} height={img.height} alt={n ? '' : name} />)}</div>)}</div>
+
+    <section class="grid" id="work">
+      {projects.map(({ id, data }) => (
+        <a class="card" href={`/work/${id}/`}><Image src={data.cardImage} alt="" widths={[670, 1340]} sizes="(max-width: 809px) 100vw, 50vw" loading="eager" quality={88} /><span class="shade"></span><span class="go"><i><Arrow size={24} d="M5 12h14M13 6l6 6-6 6" /></i><b><T t={ui.work.view} /></b></span><div class="post"><h3><T t={data.title} /></h3><p><T t={data.cardLine} /></p></div></a>
+      ))}
+    </section>
+
+    <section class="skills" id="skills">
+      <div><span class="tag"><T t={ui.services.label} /></span><h2><T t={ui.services.title} /></h2></div>
+      <ul>{ui.services.items.map((s, i) => <li style={`--i:${i}`}><b>{`0${i + 1}`}</b><div><h3><T t={s.title} /></h3><p><T t={s.text} /></p></div></li>)}</ul>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2><T t={ui.faq.title} /></h2>
+      <div>{ui.faq.items.map(({ q, a }) => <details name="faq"><summary><T t={q} /></summary><p><T t={{ ar: link(a.ar), en: link(a.en) }} html /></p></details>)}</div>
+    </section>
+
+    <section class="end" id="contact"><h2><T t={ui.contact.title} /></h2><a class="send" href={SITE.links.whatsapp}><T t={ui.nav.contactMe} /></a></section>
+  </main>
+
+  <footer><span><T t={ui.site.fullName} /> © {new Date().getFullYear()}</span><time id="clock"></time><nav><a href={SITE.links.linkedin}>LinkedIn</a><a href={SITE.links.whatsapp}><T t={ui.nav.whatsapp} /></a></nav></footer>
+
+  <script is:inline set:html={homeJs} />
+  <script>
+    // Eased wheel scrolling for mouse and trackpad. Touch keeps its native scroll.
+    import Lenis from 'lenis';
+    if (matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new Lenis({ duration: 1, autoRaf: true, anchors: { offset: -40 } });
+    }
+  </script>
+</Base>

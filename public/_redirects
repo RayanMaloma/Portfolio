@@ -1,9 +1,11 @@
 /pages/autorag.html   /work/autorag/    301
 /pages/dshopper.html  /work/dshopper/   301
 /pages/csc.html       /work/csc/        301
-/pages/rknh.html      /#playground      301
-/pages/routine.html   /#playground      301
-/pages/tamakan.html   /#playground      301
-/pages/mosbah.html    /#playground      301
-/playground           /#playground      301
-/playground/          /#playground      301
+/pages/routine.html   /work/routine/    301
+/pages/rknh.html      /#work            301
+/pages/tamakan.html   /#work            301
+/pages/mosbah.html    /#work            301
+/playground           /#work            301
+/playground/          /#work            301
+/about                /                 301
+/about/               /                 301

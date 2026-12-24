@@ -1,8 +1,9 @@
 import { defineConfig } from 'astro/config';
 
-// Static output (default). `site` is a placeholder until hosting is confirmed
-// (see docs/redesign/ASTRO_MIGRATION_PLAN.md §5) — required later for sitemap/canonicals.
+// Vercel gives the production domain at build time; canonical and share links follow it.
+const domain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export default defineConfig({
-  site: 'https://rayanmaloma.github.io',
+  site: domain ? `https://${domain}` : 'https://rayanmaloma.github.io',
   trailingSlash: 'ignore',
 });

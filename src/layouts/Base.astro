@@ -1,90 +1,44 @@
 ---
-import { SITE } from '../config/site';
-import Nav from '../components/Nav.astro';
-import Loader from '../components/Loader.astro';
-import Footer from '../components/Footer.astro';
-import ui from '../content/ui.json';
 import '../styles/tokens.css';
-import '../styles/base.css';
+import { SITE } from '../config/site';
+import T from '../components/T.astro';
+import ui from '../content/ui.json';
+import siteJs from '../scripts/site.js?raw';
 
 interface Props {
-  title?: string;
-  description?: string;
+  title: { ar: string; en: string };
+  description: string;
+  bodyClass?: string;
+  bodyStyle?: string;
+  noindex?: boolean;
 }
-const { title = `${SITE.name} — Product Designer`, description = SITE.description } = Astro.props;
+const { title, description, bodyClass, bodyStyle, noindex } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+const og = new URL('/og.png', Astro.site);
 ---
 
 <!doctype html>
-<html lang={SITE.lang} dir={SITE.dir}>
+<html lang={SITE.lang} dir={SITE.dir} data-title-ar={title.ar} data-title-en={title.en}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{title.ar}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#FAF6EF" />
-    <meta property="og:title" content={title} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content={title.ar} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/og.png" />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={og} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    {Astro.url.pathname === '/' && (
-      <script type="application/ld+json" is:inline set:html={JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Person',
-        name: SITE.name,
-        jobTitle: 'Product Designer',
-        email: `mailto:${SITE.email}`,
-        address: { '@type': 'PostalAddress', addressLocality: 'Riyadh', addressCountry: 'SA' },
-        alumniOf: 'King Saud University',
-        sameAs: [SITE.links.linkedin],
-      })} />
-    )}
-    <link rel="preload" href="/fonts/ClashDisplay-Variable.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
-    <!-- Loader gate: decide before first paint. The loader now doubles as the
-         asset-readiness gate (fonts + critical images decoded) so entrance and
-         scroll animations run without decode jank. Motion-safe users only. -->
-    <script is:inline>
-      (function () {
-        try {
-          if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.setAttribute('data-loader', 'on');
-          }
-        } catch (e) {}
-      })();
-    </script>
+    <script is:inline set:html={siteJs} />
+    <slot name="head" />
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <Loader line={ui.loader.line} />
-    <Nav />
-    <main id="main">
-      <slot />
-    </main>
-
-    <Footer />
-
-    <script>
-      // Shared [data-reveal] driver — motion-safe users only; stagger via DOM order.
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.documentElement.classList.add('js-reveal');
-        const io = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((e, i) => {
-              if (e.isIntersecting) {
-                const el = e.target as HTMLElement;
-                el.style.transitionDelay = `${Math.min(i * 60, 300)}ms`;
-                el.classList.add('is-in');
-                io.unobserve(el);
-              }
-            });
-          },
-          { rootMargin: '0px 0px -12% 0px' }
-        );
-        document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
-      }
-    </script>
+  <body id="top" class={bodyClass} style={bodyStyle}>
+    <a class="skip" href="#main"><T t={ui.site.skip} /></a>
+    <slot />
   </body>
 </html>

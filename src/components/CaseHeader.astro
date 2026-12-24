@@ -1,0 +1,6 @@
+---
+// Header of the project pages and the 404 page.
+import T from './T.astro';
+import ui from '../content/ui.json';
+---
+<header><strong><a href="/"><T t={ui.site.name} /></a></strong><a href="/#work"><T t={ui.nav.work} /></a><a href="/#contact"><T t={ui.nav.contact} /></a><button class="lang" id="lang" type="button"><span data-ar lang="en">English</span><span data-en lang="ar">العربية</span></button></header>

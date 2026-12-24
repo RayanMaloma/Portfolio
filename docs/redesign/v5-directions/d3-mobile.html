@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homepage on a phone</title>
+<style>
+html,body{margin:0;block-size:100%;background:#2b2b2b}
+body{display:grid;place-items:center;overflow:hidden}
+iframe{inline-size:375px;block-size:812px;border:10px solid #000;border-radius:48px;background:#000;scale:var(--z,1)}
+</style>
+</head>
+<body>
+<iframe src="d3-home.html" title="الصفحة الرئيسية على الجوال"></iframe>
+<script>
+const f=document.querySelector('iframe'),fit=()=>f.style.setProperty('--z',Math.min(1,(innerHeight-24)/832,(innerWidth-24)/395));
+fit();addEventListener('resize',fit);
+f.onload=()=>{const s=f.contentDocument.createElement('style');s.textContent='html{scrollbar-width:none}';f.contentDocument.head.append(s)};
+</script>
+</body>
+</html>

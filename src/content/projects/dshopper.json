@@ -1,0 +1,160 @@
+{
+  "order": 2,
+  "layout": "phones",
+  "title": {
+    "ar": "D Shopper",
+    "en": "D Shopper"
+  },
+  "cardLine": {
+    "ar": "تصميم تطبيق جوال، مشروع مقترح",
+    "en": "Mobile app design, concept project"
+  },
+  "cardImage": "../../assets/work/dshopper-card.webp",
+  "heading": {
+    "ar": "تطبيق يجمع متاجر الأزياء المحلية، من التصفح إلى التوصيل.",
+    "en": "An app that brings local fashion shops together, from browsing to delivery."
+  },
+  "stage": "#f8d5da",
+  "tint": [
+    "#2a0a14",
+    "#8f2a45",
+    "#e58a9c"
+  ],
+  "facts": [
+    {
+      "label": {
+        "ar": "دوري",
+        "en": "My part"
+      },
+      "value": {
+        "ar": "تصميم المنتج كامل",
+        "en": "Full product design"
+      }
+    },
+    {
+      "label": {
+        "ar": "المشروع",
+        "en": "Project"
+      },
+      "value": {
+        "ar": "مشروع مقترح",
+        "en": "Concept"
+      }
+    },
+    {
+      "label": {
+        "ar": "الحجم",
+        "en": "Size"
+      },
+      "value": {
+        "ar": "28 شاشة",
+        "en": "28 screens"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "image": "../../assets/work/dshopper-1.webp",
+      "title": {
+        "ar": "البداية",
+        "en": "Welcome"
+      },
+      "text": {
+        "ar": "صورة وحدة وزر واحد. تدخل على طول، وإذا عندك حساب فتسجيل الدخول تحته.",
+        "en": "One photo and one button. Go straight in, or sign in below if you have an account."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-2.webp",
+      "title": {
+        "ar": "الدخول كضيف",
+        "en": "Guest entry"
+      },
+      "text": {
+        "ar": "تختار: تكمل كضيف أو تسجل برقم جوالك. والخيارين واضحين بنفس الحجم.",
+        "en": "Continue as a guest or sign up with your mobile number. Both choices are clear and the same size."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-3.webp",
+      "title": {
+        "ar": "البحث والتصفية",
+        "en": "Search and filters"
+      },
+      "text": {
+        "ar": "تكتب اللي تبيه وتصفي النتائج من الشريط اللي فوق. والقطع اللي خلصت عليها علامة.",
+        "en": "Type what you want and narrow it from the bar on top. Sold out pieces are marked."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-4.webp",
+      "title": {
+        "ar": "المنتج",
+        "en": "Product"
+      },
+      "text": {
+        "ar": "الصورة تاخذ أكبر مساحة، وتحتها اللون والمقاس والكمية. والسعر جنب زر السلة.",
+        "en": "The photo gets the most space, with colour, size and quantity below. The price sits next to the cart button."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-5.webp",
+      "title": {
+        "ar": "المفضلة",
+        "en": "Favourites"
+      },
+      "text": {
+        "ar": "القطع اللي عجبتك محفوظة في مكان واحد، وترجع لها من الشريط السفلي.",
+        "en": "The pieces you liked are kept in one place, one tap away in the bottom bar."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-6.webp",
+      "title": {
+        "ar": "السلة",
+        "en": "Cart"
+      },
+      "text": {
+        "ar": "تزيد الكمية أو تنقصها أو تحذف القطعة من نفس الشاشة، والمجموع قدامك.",
+        "en": "Change a quantity or remove a piece on the same screen, with the total in view."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-7.webp",
+      "title": {
+        "ar": "تحديد الموقع",
+        "en": "Pick a location"
+      },
+      "text": {
+        "ar": "تحرك الخريطة أو تبحث عن عنوانك، وتثبت موقعك بزر واحد.",
+        "en": "Move the map or search for your address, then set your location with one button."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-8.webp",
+      "title": {
+        "ar": "التوصيل والدفع",
+        "en": "Delivery and payment"
+      },
+      "text": {
+        "ar": "العنوان ووقت التوصيل وكود الخصم في شاشة وحدة. وسعر كل خيار توصيل مكتوب جنبه.",
+        "en": "Address, delivery time and promo code on one screen. Each delivery option shows its price."
+      }
+    },
+    {
+      "image": "../../assets/work/dshopper-9.webp",
+      "title": {
+        "ar": "تأكيد الطلب",
+        "en": "Order confirmed"
+      },
+      "text": {
+        "ar": "رسالة واضحة إن الطلب تم ومتى يوصل، وزر ياخذك لطلباتك.",
+        "en": "A clear message that the order went through and when it arrives, with a button to your orders."
+      }
+    }
+  ],
+  "message": {
+    "ar": "صممت التطبيق كامل في Figma: الفكرة، ومسار الاستخدام، والشاشات.",
+    "en": "I designed the whole app in Figma: the idea, the user flow and the screens."
+  }
+}

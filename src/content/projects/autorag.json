@@ -1,0 +1,160 @@
+{
+  "order": 1,
+  "layout": "screens",
+  "title": {
+    "ar": "AutoRAG",
+    "en": "AutoRAG"
+  },
+  "cardLine": {
+    "ar": "تصميم منتج وواجهة أمامية (2026)",
+    "en": "Product design and front end (2026)"
+  },
+  "cardImage": "../../assets/work/autorag-card.webp",
+  "heading": {
+    "ar": "تصميم منصة ذكاء اصطناعي تجاوب من مستنداتك.",
+    "en": "Designing an AI platform that answers from your documents."
+  },
+  "stage": "#dce4f5",
+  "tint": [
+    "#0a1430",
+    "#2450b8",
+    "#8fb0f2"
+  ],
+  "facts": [
+    {
+      "label": {
+        "ar": "دوري",
+        "en": "My part"
+      },
+      "value": {
+        "ar": "تصميم وبرمجة الواجهة",
+        "en": "Design and front end"
+      }
+    },
+    {
+      "label": {
+        "ar": "المشروع",
+        "en": "Project"
+      },
+      "value": {
+        "ar": "تخرج، جامعة الملك سعود",
+        "en": "Graduation, King Saud University"
+      }
+    },
+    {
+      "label": {
+        "ar": "المدة",
+        "en": "When"
+      },
+      "value": {
+        "ar": "أبريل 2025 إلى مايو 2026",
+        "en": "April 2025 to May 2026"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "image": "../../assets/work/autorag-1.webp",
+      "title": {
+        "ar": "سؤال التجهيز",
+        "en": "Setup question"
+      },
+      "text": {
+        "ar": "يبدأ التجهيز بسؤال بسيط: وش لغة مستنداتك؟ ورقم الخطوة يوضح كم باقي.",
+        "en": "Setup opens with a simple question: what language are your documents in? A step count shows how much is left."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-2.webp",
+      "title": {
+        "ar": "اختيار الجواب",
+        "en": "Choosing an answer"
+      },
+      "text": {
+        "ar": "الخيار المحدد يصير أزرق كامل، فتعرف وش اخترت قبل ما تكمل.",
+        "en": "The selected option turns solid blue, so you know what you picked before moving on."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-3.webp",
+      "title": {
+        "ar": "مكتبة المستندات",
+        "en": "Document library"
+      },
+      "text": {
+        "ar": "كل الملفات في مكان واحد، مع بحث وترتيب. وتفاصيل الملف تبين مين رفعه وكم مرة استُخدم في الإجابات.",
+        "en": "Every file in one place, with search and sorting. File details show who uploaded it and how often it was used in answers."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-4.webp",
+      "title": {
+        "ar": "رفع الملفات",
+        "en": "File upload"
+      },
+      "text": {
+        "ar": "تسحب ملفك أو تختاره من جهازك أو تكتب النص مباشرة. والصيغ المقبولة مكتوبة قدامك.",
+        "en": "Drag a file, pick one from your device, or type the text in. The accepted formats are written right there."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-5.webp",
+      "title": {
+        "ar": "وقت السحب",
+        "en": "Dragging a file"
+      },
+      "text": {
+        "ar": "المساحة تتلون بالأزرق أول ما يوصلها الملف، فتعرف إن هذا مكانه.",
+        "en": "The area turns blue as soon as a file reaches it, so you know where to drop."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-6.webp",
+      "title": {
+        "ar": "جارٍ الرفع",
+        "en": "Uploading"
+      },
+      "text": {
+        "ar": "كل ملف له نسبته والوقت الباقي. وزر الإرسال ما يشتغل لين يكتمل الرفع.",
+        "en": "Each file shows its progress and time left. The submit button waits until everything has uploaded."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-7.webp",
+      "title": {
+        "ar": "جاهزة للإرسال",
+        "en": "Ready to submit"
+      },
+      "text": {
+        "ar": "اكتمل الرفع، فصار زر الإرسال أزرق وجاهز. وتقدر تحذف أي ملف قبلها.",
+        "en": "Uploads are complete, so the submit button turns blue. You can still remove any file first."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-8.webp",
+      "title": {
+        "ar": "المحادثة",
+        "en": "Chat"
+      },
+      "text": {
+        "ar": "تسأل بكلامك ويجيك الجواب مرتب في نقاط. ومحادثاتك السابقة محفوظة على الجنب.",
+        "en": "Ask in your own words and get an answer organised in points. Past sessions stay on the side."
+      }
+    },
+    {
+      "image": "../../assets/work/autorag-9.webp",
+      "title": {
+        "ar": "كتابة منشور",
+        "en": "Writing a post"
+      },
+      "text": {
+        "ar": "محرر نصوص داخل المنصة. تحفظ المنشور كمسودة، أو تنشره، أو تجدوله لوقت ثاني.",
+        "en": "A text editor inside the platform. Save a post as a draft, publish it, or schedule it for later."
+      }
+    }
+  ],
+  "message": {
+    "ar": "صممت المنتج في Figma وبرمجته باستخدام HTML وCSS، أما زملائي فاشتغلوا على الـ Backend والـ VDB والـ DB.",
+    "en": "I designed the product in Figma and coded it with HTML and CSS, while my teammates worked on the backend, the vector database and the database."
+  }
+}

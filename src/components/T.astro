@@ -1,0 +1,6 @@
+---
+// One piece of text in both languages; tokens.css hides the one not in use.
+interface Props { t: { ar: string; en: string }; html?: boolean }
+const { t, html } = Astro.props;
+---
+{t.ar === t.en ? t.ar : html ? <Fragment><span data-ar set:html={t.ar} /><span data-en set:html={t.en} /></Fragment> : <Fragment><span data-ar>{t.ar}</span><span data-en>{t.en}</span></Fragment>}

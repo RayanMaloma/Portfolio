@@ -1,44 +1,28 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
-// Flagship projects (IA §1). Bodies stay empty until the case-study
-// interviews land (CASE_STUDY_CONTENT_REQUIREMENTS.md); frontmatter feeds
-// the homepage Selected Work blocks and the case-page stubs.
+const text = z.object({ ar: z.string(), en: z.string() });
+
+// One JSON file per project. `layout` decides how the work is shown:
+// screens (3 per row), phones, posts (4 per row) or one large view of a live site.
 const projects = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
-  schema: z.object({
-    order: z.number(),
-    title: z.string(),
-    client: z.string(),
-    role: z.string(),
-    year: z.string(), // string so labeled placeholders are valid
-    status: z.enum(['shipped', 'in-progress', 'concept']),
-    summary: z.string(),
-    theme: z.object({
-      accent: z.string(),
-      accentDeep: z.string(),
-      wash: z.string(),
+  loader: glob({ pattern: '*.json', base: './src/content/projects' }),
+  schema: ({ image }) =>
+    z.object({
+      order: z.number(),
+      layout: z.enum(['screens', 'phones', 'posts', 'site']),
+      title: text,
+      cardLine: text,
+      cardImage: image(),
+      heading: text,
+      stage: z.string(), // ground behind the screens
+      tint: z.tuple([z.string(), z.string(), z.string()]), // next-project row: dark, main, light
+      facts: z.array(z.object({ label: text, value: text, url: z.url().optional() })),
+      shots: z.array(z.object({ image: image(), title: text, text })).default([]),
+      site: z.object({ url: z.url(), image: image() }).optional(),
+      message: text,
     }),
-    frame: z.enum(['browser', 'phone']),
-    frameLabel: z.string().optional(), // browser url pill text
-    media: z.array(z.string()).min(1), // browser: [primary, behind, front]; phone: [front, back-left, back-right]
-    mediaAlt: z.string(),
-    overlayAlt: z.string().optional(), // alt for the front supporting screen (browser frames)
-    // ── Case-study fields (optional; missing ones render labeled pending chips) ──
-    timeline: z.string().optional(),
-    team: z.string().optional(),
-    gist: z.array(z.string()).optional(),
-    context: z.string().optional(),
-    processNotes: z.array(z.string()).optional(),
-    decisions: z.array(z.object({ title: z.string(), what: z.string(), why: z.string() })).optional(),
-    features: z.array(z.object({ title: z.string(), desc: z.string() })).optional(),
-    impact: z.array(z.string()).optional(),
-    prototype: z.object({ url: z.string(), label: z.string() }).optional(),
-    gallery: z.array(z.object({ src: z.string(), alt: z.string() })).optional(),
-  }),
 });
 
-// Note: the former `playground` collection was removed 2026-07-18 — the
-// playground now lives solely as the homepage band (PlaygroundTeaser.astro);
-// its curated card list is defined there.
 export const collections = { projects };

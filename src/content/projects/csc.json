@@ -1,0 +1,64 @@
+{
+  "order": 3,
+  "layout": "site",
+  "title": {
+    "ar": "النادي الثقافي الاجتماعي",
+    "en": "Cultural & Social Club"
+  },
+  "cardLine": {
+    "ar": "تصميم موقع، جامعة الملك سعود",
+    "en": "Website design, King Saud University"
+  },
+  "cardImage": "../../assets/work/csc-card.webp",
+  "heading": {
+    "ar": "موقع يعرّف بالنادي ويجمع فعالياته، مع لوحة تحكم لفريقه.",
+    "en": "A website that introduces the club and its events, with a dashboard for its team."
+  },
+  "stage": "#d9dbde",
+  "tint": [
+    "#0d0e10",
+    "#50545b",
+    "#c3c8cf"
+  ],
+  "facts": [
+    {
+      "label": {
+        "ar": "دوري",
+        "en": "My part"
+      },
+      "value": {
+        "ar": "قيادة تصميم UI/UX",
+        "en": "Led UI/UX design"
+      }
+    },
+    {
+      "label": {
+        "ar": "الجهة",
+        "en": "Client"
+      },
+      "value": {
+        "ar": "جامعة الملك سعود",
+        "en": "King Saud University"
+      }
+    },
+    {
+      "label": {
+        "ar": "الموقع",
+        "en": "Website"
+      },
+      "value": {
+        "ar": "cscksu.com",
+        "en": "cscksu.com"
+      },
+      "url": "https://cscksu.com"
+    }
+  ],
+  "site": {
+    "url": "https://cscksu.com",
+    "image": "../../assets/work/csc-site.webp"
+  },
+  "message": {
+    "ar": "قيادة تصميم الموقع: الصفحات اللي يشوفها الزوار، ولوحة التحكم اللي يدير منها الفريق الفعاليات والشراكات.",
+    "en": "I led the design of the website: the pages visitors see, and the dashboard the team uses to manage events and partners."
+  }
+}

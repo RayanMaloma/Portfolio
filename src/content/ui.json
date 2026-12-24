@@ -1,96 +1,202 @@
 {
+  "site": {
+    "name": {
+      "ar": "ريان",
+      "en": "Rayan"
+    },
+    "fullName": {
+      "ar": "ريان العميريني",
+      "en": "Rayan Al-Omaireeni"
+    },
+    "role": {
+      "ar": "مصمم منتجات",
+      "en": "Product Designer"
+    },
+    "title": {
+      "ar": "ريان العميريني | مصمم منتجات",
+      "en": "Rayan Al-Omaireeni | Product Designer"
+    },
+    "skip": {
+      "ar": "انتقل إلى المحتوى",
+      "en": "Skip to content"
+    }
+  },
   "nav": {
-    "work": "Work",
-    "about": "About",
-    "email": "Email",
-    "linkedin": "LinkedIn"
+    "work": {
+      "ar": "أعمالي",
+      "en": "Work"
+    },
+    "services": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "questions": {
+      "ar": "الأسئلة",
+      "en": "Questions"
+    },
+    "contact": {
+      "ar": "تواصل",
+      "en": "Contact"
+    },
+    "contactMe": {
+      "ar": "تواصل معي",
+      "en": "Contact me"
+    },
+    "whatsapp": {
+      "ar": "واتساب",
+      "en": "WhatsApp"
+    }
   },
   "hero": {
-    "kicker": "Product Designer — UX · UI · AI",
-    "firstName": "Rayan",
-    "lastName": "Al-Omaireeni"
-  },
-  "loader": {
-    "line": "warming up the coral"
+    "plain": {
+      "ar": "أهلين، أنا ريان. أصمم منتجات رقمية سهلة باليد وحلوة بالعين",
+      "en": "Hi, I'm Rayan. I design digital products that feel easy and look good"
+    },
+    "lines": [
+      {
+        "fit": "أهل*ين، أن*ا ري*ان 👋🏼",
+        "text": "أهلـــــين، أنــــا ريـــــان 👋🏼"
+      },
+      {
+        "fit": "أصمم منتج*ات رقمي*ة",
+        "text": "أصمم منتجــــــات رقميــــــة"
+      },
+      {
+        "fit": "سهلة باليد وحلوة بالعين",
+        "text": "سهلة باليد وحلوة بالعين"
+      }
+    ],
+    "en": [
+      "Hi, I'm Rayan 👋🏼",
+      "I design digital products that feel easy and look good"
+    ],
+    "cta": {
+      "ar": "خلّنا نبدأ مشروعك",
+      "en": "Let's start your project"
+    }
   },
   "work": {
-    "label": "Selected Work",
-    "hint": "Three projects, three worlds",
-    "viewCase": "View case",
-    "concept": "Concept"
+    "view": {
+      "ar": "عرض المشروع",
+      "en": "View project"
+    },
+    "next": {
+      "ar": "المشروع التالي",
+      "en": "Next project"
+    },
+    "visit": {
+      "ar": "زيارة الموقع",
+      "en": "Visit website"
+    }
   },
-  "positioning": {
-    "label": "What I do",
-    "statement": "I design products end-to-end — from ambiguous idea to shipped interface.",
-    "pillars": [
+  "services": {
+    "label": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "title": {
+      "ar": "من الفكرة الأولى إلى واجهة جاهزة",
+      "en": "From first idea to finished interface"
+    },
+    "items": [
       {
-        "num": "01",
-        "title": "Product Strategy & UX",
-        "line": "Understanding the problem before drawing the screen.",
-        "subs": [
-          "User research & requirements analysis",
-          "Flows & information architecture",
-          "Wireframing & prototyping"
-        ]
+        "title": {
+          "ar": "تصميم الواجهات وتجربة المستخدم",
+          "en": "User interface and experience design"
+        },
+        "text": {
+          "ar": "أنظّم المحتوى ومسارات الاستخدام، وأصمّم الشاشات بجميع حالاتها، من المخططات الأولية إلى واجهات جاهزة للتطوير.",
+          "en": "I structure content and user flows, and design screens in all their states, from early wireframes to interfaces ready for development."
+        }
       },
       {
-        "num": "02",
-        "title": "Interface & Design Systems",
-        "line": "Interfaces that scale past the first screen.",
-        "subs": [
-          "UI design",
-          "Design systems",
-          "Responsive craft"
-        ]
+        "title": {
+          "ar": "تصميم المواقع وتطوير واجهاتها",
+          "en": "Website design and front-end development"
+        },
+        "text": {
+          "ar": "أصمّم مواقع متجاوبة باللغتين العربية والإنجليزية، وأطوّر واجهاتها الأمامية.",
+          "en": "I design responsive websites in Arabic and English and develop their front end."
+        }
       },
       {
-        "num": "03",
-        "title": "AI & Emerging Products",
-        "line": "Product design for AI-era software — grounded in a Computer Information Systems degree, not buzzwords.",
-        "subs": [
-          "AI product patterns — AutoRAG",
-          "Bridging users, business & technology",
-          "Design-to-build collaboration"
-        ]
+        "title": {
+          "ar": "الهويات البصرية والحملات الإعلانية",
+          "en": "Brand identity and advertising campaigns"
+        },
+        "text": {
+          "ar": "أصمّم الشعارات وأنظمة الألوان والخطوط، وأطبّقها على المنتجات الرقمية والمطبوعات ومنصات التواصل الاجتماعي.",
+          "en": "I design logos, colour systems and typography, and apply them to digital products, print and social media."
+        }
       }
     ]
   },
-  "playground": {
-    "title": "Playground",
-    "teaserCaption": "Where I let the graphic designer out — drag to explore"
-  },
-  "aboutTeaser": {
-    "label": "About",
-    "story": "I started in graphic design — identities, posters and campaigns for KSU clubs — and followed the questions into product design. Now I design products end-to-end, backed by a Computer Information Systems degree from King Saud University.",
-    "chips": [
-      "CIS @ KSU · GPA 4.63",
-      "Graphic → Product",
-      "Riyadh"
-    ],
-    "cta": "More about me"
-  },
-  "footer": {
-    "headline": "Let's build something people remember.",
-    "copyEmail": "Copy my email",
-    "copied": "Copied!",
-    "links": {
-      "linkedin": "LinkedIn",
-      "whatsapp": "WhatsApp",
-      "resume": "Resume ↓"
+  "faq": {
+    "title": {
+      "ar": "الأسئلة الشائعة",
+      "en": "Common questions"
     },
-    "credits": "Designed & built by Rayan",
-    "copyright": "© 2026 Rayan Al-Omaireeni"
+    "items": [
+      {
+        "q": {
+          "ar": "تصمم فقط، أو تبرمج بعد؟",
+          "en": "Do you only design, or code too?"
+        },
+        "a": {
+          "ar": "الاثنين. في AutoRAG صممت المنتج في فيقما وبرمجت واجهته الأمامية.",
+          "en": "Both. For AutoRAG I designed the product in Figma and coded its front end."
+        }
+      },
+      {
+        "q": {
+          "ar": "وش الأدوات اللي تستخدمها؟",
+          "en": "Which tools do you use?"
+        },
+        "a": {
+          "ar": "فيقما لتصميم الواجهات، وأدوبي للهويات والحملات.",
+          "en": "Figma for interface design, and Adobe for brand identities and campaigns."
+        }
+      },
+      {
+        "q": {
+          "ar": "وش خلفيتك؟",
+          "en": "What is your background?"
+        },
+        "a": {
+          "ar": "أكثر من 4 سنوات في التصميم الجرافيكي، وأكثر من سنة في الـ UI/UX.",
+          "en": "More than 4 years in graphic design, and more than a year in UI/UX."
+        }
+      },
+      {
+        "q": {
+          "ar": "كيف نبدأ؟",
+          "en": "How do we start?"
+        },
+        "a": {
+          "ar": "أرسل لي على <a href=\"{whatsapp}\">الواتساب</a>، وننسق اجتماع نتناقش فيه.",
+          "en": "Message me on <a href=\"{whatsapp}\">WhatsApp</a> and we'll set up a meeting to talk it through."
+        }
+      }
+    ]
   },
-  "case": {
-    "back": "← All work",
-    "next": "Next case",
-    "livePrototype": "Live prototype",
-    "launchDemo": "Launch interactive demo",
-    "openNewTab": "Open in new tab"
+  "contact": {
+    "title": {
+      "ar": "عندك فكرة؟ خلّنا نبدأ فيها.",
+      "en": "Got an idea? Let's start on it."
+    }
   },
   "notFound": {
-    "title": "This corner is empty.",
-    "line": "The page you're after moved, or never existed.",
-    "cta": "Back to the homepage"
+    "title": {
+      "ar": "الصفحة غير موجودة",
+      "en": "Page not found"
+    },
+    "line": {
+      "ar": "الرابط قديم أو فيه خطأ.",
+      "en": "The link is old or mistyped."
+    },
+    "cta": {
+      "ar": "الصفحة الرئيسية",
+      "en": "Go to homepage"
+    }
   }
 }
